@@ -1,4 +1,4 @@
-# HerbStore: Full-Stack E-Commerce Template
+# HerbStore: Full-Stack E-Commerce 
 
 A complete online store built with the MERN stack: a customer storefront, Razorpay checkout, and an admin panel for running the business.
 
