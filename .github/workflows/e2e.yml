@@ -102,7 +102,9 @@ jobs:
           path: all-blob-reports/
 
       - name: Merge blob reports into HTML
-        run: npx playwright merge-reports --reporter=html all-blob-reports/ --output merged-report
+        run: npx playwright merge-reports --reporter=html all-blob-reports/
+        env:
+          PLAYWRIGHT_HTML_OUTPUT_DIR: merged-report
 
       - name: Upload merged HTML report
         uses: actions/upload-artifact@v4
