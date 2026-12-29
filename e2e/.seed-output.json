@@ -1,0 +1,93 @@
+{
+  "admin": {
+    "email": "admin@e2e.test",
+    "password": "AdminPass123!",
+    "id": "6b32414b8b2c1489cac6ffe4"
+  },
+  "shopper": {
+    "email": "shopper@e2e.test",
+    "password": "ShopperPass123!",
+    "id": "6b32414c8b2c1489cac6ffec"
+  },
+  "categories": [
+    {
+      "name": "Herbal Teas",
+      "slug": "herbal-teas"
+    },
+    {
+      "name": "Wellness Powders",
+      "slug": "powders"
+    },
+    {
+      "name": "Wellness Elixirs",
+      "slug": "wellness"
+    },
+    {
+      "name": "Gift Sets",
+      "slug": "gift-sets"
+    }
+  ],
+  "products": [
+    {
+      "_id": "6b32414c8b2c1489cac6fff8",
+      "name": "Blue Pea Serenity Blend",
+      "slug": "blue-pea-serenity-blend",
+      "categories": [
+        "herbal-teas"
+      ],
+      "status": "active"
+    },
+    {
+      "_id": "6b32414c8b2c1489cac6fffc",
+      "name": "Raw Ashwagandha Root Powder",
+      "slug": "raw-ashwagandha-root-powder",
+      "categories": [
+        "powders"
+      ],
+      "status": "active"
+    },
+    {
+      "_id": "6b32414c8b2c1489cac6ffff",
+      "name": "Turmeric Glow Elixir",
+      "slug": "turmeric-glow-elixir",
+      "categories": [
+        "wellness"
+      ],
+      "status": "active"
+    },
+    {
+      "_id": "6b32414c8b2c1489cac70002",
+      "name": "Hibiscus Bloom Tea",
+      "slug": "hibiscus-bloom-tea",
+      "categories": [
+        "herbal-teas"
+      ],
+      "status": "active"
+    },
+    {
+      "_id": "6b32414c8b2c1489cac70005",
+      "name": "Festive Wellness Gift Box",
+      "slug": "festive-wellness-gift-box",
+      "categories": [
+        "gift-sets"
+      ],
+      "status": "active"
+    },
+    {
+      "_id": "6b32414c8b2c1489cac70008",
+      "name": "Draft Unreleased Tonic",
+      "slug": "draft-unreleased-tonic",
+      "categories": [
+        "wellness"
+      ],
+      "status": "draft"
+    }
+  ],
+  "blog": {
+    "title": "The Ayurvedic Guide to Evening Wellness",
+    "slug": "the-ayurvedic-guide-to-evening-wellness"
+  },
+  "coupon": {
+    "code": "WELCOME10"
+  }
+}

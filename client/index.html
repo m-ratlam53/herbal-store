@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Meta Tags -->
+    <title>HerbStore — Rooted in Tradition | Natural & Herbal Products</title>
+    <meta name="description" content="Discover premium natural & herbal products at HerbStore. Shop herbal teas, oils, skincare, hair care & wellness products. 100% natural, cruelty-free & FSSAI certified." />
+    <meta name="keywords" content="herbal products, natural skincare, ayurvedic products, herbal tea, wellness products, organic, cruelty-free, HerbStore" />
+    <meta name="author" content="HerbStore" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="HerbStore — Rooted in Tradition" />
+    <meta property="og:description" content="Premium herbal teas, powders & wellness products — sourced from nature, backed by tradition." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&q=80&w=1200" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://www.example.com" />
+    <meta property="og:site_name" content="HerbStore" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="HerbStore — Rooted in Tradition" />
+    <meta name="twitter:description" content="Premium herbal teas, powders & wellness products — sourced from nature, backed by tradition." />
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&q=80&w=1200" />
+    
+    <!-- Image CDN preconnect -->
+    <link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
+    <link rel="dns-prefetch" href="https://res.cloudinary.com">
+
+    <!-- Hero LCP image preload — must match HeroSection DEFAULTS.backgroundImage* -->
+    <link
+      rel="preload"
+      as="image"
+      href="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&q=80&w=1600"
+      imagesrcset="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&q=80&w=768 768w, https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&q=80&w=1024 1024w, https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&q=80&w=1600 1600w"
+      imagesizes="100vw"
+      fetchpriority="high"
+      crossorigin="anonymous"
+    >
+
+    <!-- Fonts: preconnect then render-blocking stylesheet (font-display:swap in Google's CSS
+         ensures text is visible immediately via fallback; swap is safe once Inter/Playfair
+         are in the browser cache on repeat visits. Async load causes font-swap CLS.) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap">
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#1B4332" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

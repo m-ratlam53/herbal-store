@@ -1,0 +1,46 @@
+{
+  "name": "herbal-store-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node scripts/seed.js",
+    "seed:categories": "node seeds/seedCategories.js",
+    "migrate:category-slug": "node scripts/migrate-wellness-powders-slug.js",
+    "migrate:category-slug:dry-run": "node scripts/migrate-wellness-powders-slug.js --dry-run",
+    "migrate:category-array": "node scripts/migrate-category-to-array.js",
+    "migrate:category-array:dry-run": "node scripts/migrate-category-to-array.js --dry-run"
+  },
+  "dependencies": {
+    "@sentry/node": "^11.6.0",
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.1.0",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.3",
+    "express-async-handler": "^1.2.0",
+    "express-rate-limit": "^8.4.0",
+    "helmet": "^8.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.2.1",
+    "morgan": "^1.10.1",
+    "multer": "^2.4.0",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^10.0.16",
+    "pdfkit": "^0.19.1",
+    "razorpay": "^2.9.2",
+    "slugify": "^1.6.6",
+    "winston": "^3.19.0",
+    "zod": "^4.3.6"
+  },
+  "overrides": {
+    "qs": "6.16.0",
+    "uuid": "14.0.2"
+  }
+}

@@ -1,0 +1,2 @@
+export const FREE_SHIPPING_THRESHOLD = 720;
+export const FREE_SHIPPING_CHARGE = 60;

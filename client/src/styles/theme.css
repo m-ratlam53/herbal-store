@@ -1,0 +1,113 @@
+:root {
+  --color-primary:     #1B4332;
+  --color-primary-dark:#0d2b1e;
+  --color-accent:      #D4A853;
+  --color-accent-dark: #b8892a;
+  --color-bg:          #FAFAF7;
+  --color-surface:     #FFFFFF;
+
+  --color-brown:       #8B5E3C;
+  --color-beige:       #C8B89A;
+  --color-beige-light: #E8E0D0;
+  --color-sage:        #5a7a5a;
+
+  --color-text:        #1A1A1A;
+  --color-text-muted:  #4A5568;
+  --color-muted:       var(--color-text-muted);
+  --color-placeholder: #9b9b9b;
+
+  --color-success:     #2d7a2d;
+  --color-error:       #c0392b;
+  --color-warning:     #d4860b;
+  --color-info:        #2563eb;
+
+  --font-display:   'Playfair Display', Georgia, serif;
+  --font-heading:   var(--font-display);
+  --font-body:      'Inter', system-ui, -apple-system, sans-serif;
+
+  --text-xs:    0.75rem;
+  --text-sm:    0.875rem;
+  --text-base:  1rem;
+  --text-lg:    1.125rem;
+  --text-xl:    1.25rem;
+  --text-2xl:   1.5rem;
+  --text-3xl:   1.875rem;
+  --text-4xl:   2.25rem;
+  --text-5xl:   3rem;
+
+  --leading-tight:   1.2;
+  --leading-snug:    1.35;
+  --leading-normal:  1.6;
+  --leading-relaxed: 1.75;
+
+  --tracking-tight:  -0.01em;
+  --tracking-normal: 0;
+  --tracking-wide:   0.05em;
+  --tracking-wider:  0.1em;
+  --tracking-widest: 0.18em;
+
+  --border:       var(--color-beige);
+  --border-light: var(--color-beige-light);
+  --border-dark:  var(--color-beige);
+
+  --radius-xs:   4px;
+  --radius-sm:   8px;
+  --radius:      12px;
+  --radius-md:   12px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-pill: 50px;
+
+  --shadow-sm:    0 1px 4px rgba(0,0,0,0.06);
+  --shadow:       0 4px 16px rgba(0,0,0,0.08);
+  --shadow-md:    0 6px 20px rgba(0,0,0,0.10);
+  --shadow-lg:    0 12px 36px rgba(0,0,0,0.12);
+  --shadow-hover: 0 8px 28px rgba(27,67,50,0.15);
+  --shadow-card:  var(--shadow);
+
+  --space-1:    4px;
+  --space-2:    8px;
+  --space-3:    12px;
+  --space-4:    16px;
+  --space-5:    20px;
+  --space-6:    24px;
+  --space-8:    32px;
+  --space-10:   40px;
+  --space-12:   48px;
+  --space-16:   64px;
+  --space-20:   80px;
+  --space-24:   96px;
+
+  --space-xs:  4px;
+  --space-sm:  8px;
+  --space-md:  16px;
+  --space-lg:  24px;
+  --space-xl:  32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  --transition-fast:   all 0.15s ease;
+  --transition-base:   all 0.2s ease;
+  --transition-slow:   all 0.3s ease;
+  --transition-slower: all 0.5s ease;
+
+  --z-behind:    -1;
+  --z-base:       0;
+  --z-raised:    10;
+  --z-dropdown: 100;
+  --z-sticky:   200;
+  --z-overlay:  500;
+  --z-modal:   1000;
+  --z-toast:   2000;
+
+  --border-radius-btn: var(--radius-sm);
+
+  --text:       var(--color-text);
+  --muted:      var(--color-text-muted);
+  --cream:      var(--color-bg);
+  --beige:      var(--color-beige);
+  --green-dark: var(--color-primary);
+
+  --bg-section-a: #ffffff;
+  --bg-section-b: var(--color-bg);
+}

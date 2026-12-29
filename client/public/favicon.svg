@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <title>HerbStore</title>
+  <rect width="72" height="72" rx="16" fill="#1B4332"/>
+  <path d="M20 50C18 30 30 20 53 19C54 41 43 53 27 49" fill="#FFFFFF"/>
+  <path d="M18 56C24 44 32 36 43 29" fill="none" stroke="#1B4332" stroke-width="3" stroke-linecap="round"/>
+</svg>

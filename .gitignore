@@ -1,0 +1,81 @@
+# Dependencies
+
+node_modules/
+
+# Environment & secrets (keep .env.example files committed)
+
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Build output
+
+client/dist/
+client/.vite/
+
+# Logs
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime uploads
+
+uploads/
+server/uploads/
+
+# Client-provided product data (raw imports, not for commit)
+
+import/
+
+# Test & Coverage
+
+coverage/
+server/coverage/
+.nyc_output/
+*.lcov
+
+# Playwright
+
+playwright-report/
+e2e-report/
+test-results/
+e2e-results.json
+
+# Migration reports
+
+server/migrations/reports/*.json
+
+# Caches
+
+.cache/
+.parcel-cache/
+.turbo/
+
+# Temporary files
+
+*.tmp
+*.temp
+client/NUL
+
+# OS files
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+
+.idea/
+*.swp
+*.swo
+*~
+
+# Optional: VS Code workspace settings
+
+# .vscode/
+*audit_check*
+

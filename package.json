@@ -1,0 +1,36 @@
+{
+  "name": "herbal-store-template",
+  "version": "1.0.0",
+  "description": "Full-stack MERN e-commerce template (React + Vite + Express + MongoDB).",
+  "main": "index.js",
+  "scripts": {
+    "dev:backend": "cd server && npm run dev",
+    "dev:frontend": "cd client && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "seed": "cd server && npm run seed",
+    "seed:categories": "cd server && npm run seed:categories",
+    "test:e2e": "playwright test",
+    "test:e2e:report": "playwright show-report e2e-report",
+    "test:e2e:customer": "playwright test e2e/tests/customer",
+    "test:e2e:admin": "playwright test e2e/tests/admin",
+    "test:e2e:api": "playwright test e2e/tests/api",
+    "test:e2e:security": "playwright test e2e/tests/security",
+    "test:e2e:performance": "playwright test e2e/tests/performance",
+    "demo": "concurrently -k \"node e2e/scripts/start-test-backend.mjs\" \"npm --prefix client run dev -- --mode test --strictPort\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.5.0",
+    "@playwright/test": "^1.61.1",
+    "mongodb-memory-server": "^11.2.0",
+    "mongoose": "^9.7.3"
+  },
+  "private": true
+}
